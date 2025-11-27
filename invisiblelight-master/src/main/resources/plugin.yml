@@ -1,0 +1,7 @@
+name: InvisibleLight
+version: 1.0.0
+main: org.klev1er.invisiblelight.InvisibleLightPlugin
+api-version: "1.21"
+folia-supported: true
+description: Плагин для крафта и управления невидимыми блоками света
+author: Klev1er
